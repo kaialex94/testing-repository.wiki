@@ -1,4 +1,4 @@
-##10/20 Meeting 1
+##10/20/16
 
 ###2 Main Goals of Data Squad: 
 
